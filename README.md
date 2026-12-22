@@ -20,3 +20,18 @@
 &nbsp;&nbsp;<br>
 <a href='https://arxiv.org/abs/2610.35515'><img src='https://img.shields.io/badge/arXiv-2610.35515-b31b1b.svg'></a> &nbsp;&nbsp;
 
+
+
+
+## 🎫 <a name="license"></a>License
+This project is released under the [Apache 2.0 license](LICENSE).
+
+## <a name="citation"></a>🎓 Citation
+```
+@inproceedings{li2026hifipix,
+  title={HiFiPix: Bringing High-Fidelity Real-World Super-Resolution Back to Pixel Space},
+  author={Li, Wenjie and Chen, Du and Wang, Hui and Fan, Linlong and Lv, Youwei and Chen, Zeyi and Chen, Zehan and Chen, Jinwei and Guo, Heng and Ma, Zhanyu and others},
+  booktitle={ICLR},
+  year={2027}
+}
+```
