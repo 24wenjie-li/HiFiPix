@@ -30,7 +30,7 @@
 ## ⚙️ Dependencies and Installation
 ```
 # git clone this repository
-git clone https://github.com/Microtreei/HiFiPix.git
+git clone https://github.com/24wenjie-li/HiFiPix.git
 cd HiFiPix
 
 # create an environment 
