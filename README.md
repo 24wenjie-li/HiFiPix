@@ -39,6 +39,41 @@ conda activate HiFiPix
 pip install -r requirements.txt
 ```
 
+## 🌈 <a name="start"></a>Evaluation
+#### Step 1: Download the test datasets
+- **Download RealSR and DrealSR testsets** from [GoogleDrive](https://drive.google.com/drive/folders/1XJY9Qxhz0mqjTtgDXr07oFy9eJr8jphI?usp=drive_link) or [OneDrive](https://1drv.ms/f/c/d75249b59f444489/EsQQ2LLXp7pHsYMBVubgcsYBvEQXMmcNXGnz695odCGByQ?e=cRTmOX). We sincerely thank the authors of StableSR for their well-curated test dataset.
+- **Download the GeneralMix subset of GGT-100K testsets** from [Huggingface](https://huggingface.co/datasets/VCLab-PolyU/GGT-100K/blob/main/GGT-100K/test.zip). We sincerely thank the authors of GGT-100K for their well-curated test dataset.
+- **Download our benchmark Dual-Q-Bench** from [GoogleDrive]().
+- **Unzip** them into `val/Test_sets/`, the data folder should be like this:
+```
+├── val
+    ├── Test_sets
+        ├── GGT-100K-GeneralMix
+        │   ├── lq
+        │   ├── gt
+        ├── Dual-Q-Bench
+        │   ├── lq
+        │   ├── gt
+        ├── DrealSRVal_crop128
+        │   ├── test_LR
+        │   ├── test_HR
+        ├── RealSRVal_crop128
+            ├── test_LR
+            ├── test_HR
+```
+#### Step 2: Download the pretrained models
+- Download our lora weights `weight_pixel/HiFiPix` from [GoogleDrive]().
+
+#### Step 3: Run testing command
+Use **Dual-Q-Bench** as an example.
+```
+
+```
+#### Step 4: Run testing metrics command
+```
+
+```
+
 
 ## 🎫 <a name="license"></a>License
 This project is released under the [Apache 2.0 license](LICENSE).
