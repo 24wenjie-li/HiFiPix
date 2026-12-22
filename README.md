@@ -39,11 +39,11 @@ conda activate HiFiPix
 pip install -r requirements.txt
 ```
 
-## 🌈 <a name="start"></a>Evaluation
+## 🌈 <a name="start"></a>Quick Evaluation
 #### Step 1: Download the test datasets
 - **Download RealSR and DrealSR testsets** from [GoogleDrive](https://drive.google.com/drive/folders/1XJY9Qxhz0mqjTtgDXr07oFy9eJr8jphI?usp=drive_link) or [OneDrive](https://1drv.ms/f/c/d75249b59f444489/EsQQ2LLXp7pHsYMBVubgcsYBvEQXMmcNXGnz695odCGByQ?e=cRTmOX). We sincerely thank the authors of StableSR for their well-curated test dataset.
 - **Download the GeneralMix subset of GGT-100K testsets** from [Huggingface](https://huggingface.co/datasets/VCLab-PolyU/GGT-100K/blob/main/GGT-100K/test.zip). We sincerely thank the authors of GGT-100K for their well-curated test dataset.
-- **Download our benchmark Dual-Q-Bench** from [GoogleDrive]().
+- **Download our benchmark Dual-Q-Bench** from [GoogleDrive](https://drive.google.com/file/d/1TgAQNuEXtOo7FhlZyvQiGhDs9mL6wwCd/view?usp=drive_link).
 - **Unzip** them into `val/Test_sets/`, the data folder should be like this:
 ```
 ├── val
@@ -53,7 +53,7 @@ pip install -r requirements.txt
         │   ├── gt
         ├── Dual-Q-Bench
         │   ├── lq
-        │   ├── gt
+        │   ├── hq
         ├── DrealSRVal_crop128
         │   ├── test_LR
         │   ├── test_HR
@@ -76,7 +76,7 @@ Use **Dual-Q-Bench** test set as the test example.
 
 
 ## <a name="results"></a>🔎 Results
-
+- We have relased our `visual results` of RealSR, DrealSR, GGT-GeneralMix, and Dual-Q-Bench in [GoogleDrive](https://drive.google.com/file/d/1VeEN4FLykdDX788kiw_k42vQb--UrQ_X/view?usp=drive_link).
 
 
 ## 🎫 <a name="license"></a>License
