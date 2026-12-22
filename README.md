@@ -27,6 +27,17 @@
       
 :hugs: If HiFiPix is helpful to your projects, please help star this repo. Thanks! :hugs:
 
+## ⚙️ Dependencies and Installation
+```
+# git clone this repository
+git clone https://github.com/Microtreei/HiFiPix.git
+cd HiFiPix
+
+# create an environment 
+conda create -n HiFiPix python=3.9
+conda activate HiFiPix
+pip install -r requirements.txt
+```
 
 
 ## 🎫 <a name="license"></a>License
