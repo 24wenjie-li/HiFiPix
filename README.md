@@ -22,8 +22,8 @@
 
 ## 🔥 <a name="news"></a>News
 - [ ] Relase our training code and implementation details.
-- [x] **[2026.12.23]** Release the HiFiPix, including the inference codes, benchmark, and pretrained weight.
-- [x] **[2026.12.19]** This repo is created.
+- [x] Release the HiFiPix, including the inference codes, benchmark, and pretrained weight.
+- [x] This repo is created.
 
 :hugs: If HiFiPix is helpful to your projects, please help star this repo. Thanks! :hugs:
 
