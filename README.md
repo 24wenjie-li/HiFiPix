@@ -65,7 +65,7 @@ pip install -r requirements.txt
 - Download our lora weights `weight_pixel/HiFiPix` from [GoogleDrive]().
 
 #### Step 3: Run testing command
-Use **Dual-Q-Bench** as an example.
+Use **Dual-Q-Bench** test set as the test example.
 ```
 
 ```
@@ -73,6 +73,10 @@ Use **Dual-Q-Bench** as an example.
 ```
 
 ```
+
+
+## <a name="results"></a>🔎 Results
+
 
 
 ## 🎫 <a name="license"></a>License
