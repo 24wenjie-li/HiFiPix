@@ -7,12 +7,16 @@
     <a href='https://openreview.net/profile?id=~Linlong_Fan3' target='_blank'>Linlong Fan<sup>2</sup></a>&emsp;
     <a href='https://youweilyu.github.io/' target='_blank'>Youwei Lv<sup>2</sup></a>&emsp;
     <a href='https://openreview.net/profile?id=~Zeyi_Chen2' target='_blank'>Zeyi Chen<sup>2,3</sup></a>&emsp;
-    <a href='https://openreview.net/profile?id=~Zehan_Chen3' target='_blank'>Zehan Chen<sup>2,3</sup></a>
+    <a href='https://openreview.net/profile?id=~Zehan_Chen3' target='_blank'>Zehan Chen<sup>2,3</sup></a>&emsp;
     <a href='https://scholar.google.com/citations?hl=zh-CN&user=Pcsml4oAAAAJ' target='_blank'>Jinwei Chen<sup>2</sup></a>&emsp;
     <a href='https://gh-home.github.io/' target='_blank'>Heng Guo<sup>1</sup></a>&emsp;
-    <a href='https://zhanyuma.cn/' target='_blank'>Zhanyu Ma<sup>1</sup></a>
-    <a href='https://fqnchina.github.io/' target='_blank'>Qingnan Fan<sup>2,*</sup></a>&emsp;
+    <a href='https://zhanyuma.cn/' target='_blank'>Zhanyu Ma<sup>1</sup></a>&emsp;
+    <a href='https://fqnchina.github.io/' target='_blank'>Qingnan Fan<sup>2</sup></a>&emsp;
 </div>
 <div>
     <sup>1</sup>Beijing University of Posts and Telecommunications, <sup>2</sup>vivo Mobile Communication Co. Ltd, <sup>3</sup>Zhejiang University
 </div>
+
+&nbsp;&nbsp;<br>
+<a href='https://arxiv.org/abs/2610.35515'><img src='https://img.shields.io/badge/arXiv-2610.35515-b31b1b.svg'></a> &nbsp;&nbsp;
+
