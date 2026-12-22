@@ -62,7 +62,7 @@ pip install -r requirements.txt
             ├── test_HR
 ```
 #### Step 2: Download the pretrained models
-- Download our lora weights `weight_pixel/HiFiPix` from [GoogleDrive]().
+- Download our lora weights `weight_pixel/HiFiPix` from [GoogleDrive](https://drive.google.com/file/d/1Omdb1nTHD3ch4fvxs4Q7CoYHKUKwnIqR/view?usp=drive_link).
 
 #### Step 3: Run testing command
 Use **Dual-Q-Bench** test set as the test example.
