@@ -76,7 +76,7 @@ Use **Dual-Q-Bench** test set as the test example.
 
 
 ## <a name="results"></a>🔎 Results
-- We have relased our `visual results` of RealSR, DrealSR, GGT-GeneralMix, and Dual-Q-Bench in [GoogleDrive](https://drive.google.com/file/d/1VeEN4FLykdDX788kiw_k42vQb--UrQ_X/view?usp=drive_link).
+- We have relased the `visual results` of our method for RealSR, DrealSR, GGT-GeneralMix, and Dual-Q-Bench test sets in [GoogleDrive](https://drive.google.com/file/d/1VeEN4FLykdDX788kiw_k42vQb--UrQ_X/view?usp=drive_link).
 
 
 ## 🎫 <a name="license"></a>License
