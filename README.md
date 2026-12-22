@@ -27,6 +27,7 @@
 This project is released under the [Apache 2.0 license](LICENSE).
 
 ## <a name="citation"></a>🎓 Citation
+If our work is useful for your research, please consider citing:
 ```
 @inproceedings{li2026hifipix,
   title={HiFiPix: Bringing High-Fidelity Real-World Super-Resolution Back to Pixel Space},
