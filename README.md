@@ -23,8 +23,8 @@
 ## 🔥 <a name="news"></a>News
 - [ ] Relase our training code and implementation details.
 - [x] Release the HiFiPix, including the inference codes, benchmark, and pretrained weight.
-- [x] This repo is created.
-
+- [x] This repo is created and paper is relased.
+      
 :hugs: If HiFiPix is helpful to your projects, please help star this repo. Thanks! :hugs:
 
 
