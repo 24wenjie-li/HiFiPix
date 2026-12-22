@@ -48,7 +48,7 @@ If our work is useful for your research, please consider citing:
 ```
 @inproceedings{li2026hifipix,
   title={HiFiPix: Bringing High-Fidelity Real-World Super-Resolution Back to Pixel Space},
-  author={Li, Wenjie and Chen, Du and Wang, Hui and Fan, Linlong and Lv, Youwei and Chen, Zeyi and Chen, Zehan and Chen, Jinwei and Guo, Heng and Ma, Zhanyu and others},
+  author={Li, Wenjie and Chen, Du and Wang, Hui and Fan, Linlong and Lv, Youwei and Chen, Zeyi and Chen, Zehan and Chen, Jinwei and Guo, Heng and Ma, Zhanyu and Qingnan Fan},
   booktitle={ICLR},
   year={2027}
 }
