@@ -1,3 +1,18 @@
-# HiFiPix
+# HiFiPix: Bringing High-Fidelity Real-World Super-Resolution Back to Pixel Space
 
-Code will be coming soon！
+<div>
+    <a href='https://24wenjie-li.github.io/' target='_blank'>Wenjie Li<sup>1,2</sup></a>&emsp;
+    <a href='https://github.com/ChrisDud0257' target='_blank'>Du Chen<sup>2</sup></a>&emsp;
+    <a href='https://openreview.net/profile?id=~Hui_Wang8' target='_blank'>Hui Wang<sup>2</sup></a>&emsp;
+    <a href='https://openreview.net/profile?id=~Linlong_Fan3' target='_blank'>Linlong Fan<sup>2</sup></a>&emsp;
+    <a href='https://youweilyu.github.io/' target='_blank'>Youwei Lv<sup>2</sup></a>&emsp;
+    <a href='https://openreview.net/profile?id=~Zeyi_Chen2' target='_blank'>Zeyi Chen<sup>2,3</sup></a>&emsp;
+    <a href='https://openreview.net/profile?id=~Zehan_Chen3' target='_blank'>Zehan Chen<sup>2,3</sup></a>
+    <a href='https://scholar.google.com/citations?hl=zh-CN&user=Pcsml4oAAAAJ' target='_blank'>Jinwei Chen<sup>2</sup></a>&emsp;
+    <a href='https://gh-home.github.io/' target='_blank'>Heng Guo<sup>1</sup></a>&emsp;
+    <a href='https://zhanyuma.cn/' target='_blank'>Zhanyu Ma<sup>1</sup></a>
+    <a href='https://fqnchina.github.io/' target='_blank'>Qingnan Fan<sup>2,*</sup></a>&emsp;
+</div>
+<div>
+    <sup>1</sup>Beijing University of Posts and Telecommunications, <sup>2</sup>vivo Mobile Communication Co. Ltd, <sup>3</sup>Zhejiang University
+</div>
