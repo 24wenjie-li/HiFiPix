@@ -21,9 +21,9 @@
 <a href='https://arxiv.org/abs/2610.35515'><img src='https://img.shields.io/badge/arXiv-2610.35515-b31b1b.svg'></a> &nbsp;&nbsp;
 
 ## 🔥 <a name="news"></a>News
-- **[x]** Relase our training code and implementation details.
-- **[2026.12.23]** Release the HiFiPix, including the inference codes, benchmark, and pretrained weight.
-- **[2026.12.19]** This repo is created.
+- [] **[2027.xx.xx]** Relase our training code and implementation details.
+- [x] **[2026.12.23]** Release the HiFiPix, including the inference codes, benchmark, and pretrained weight.
+- [x] **[2026.12.19]** This repo is created.
 
 :hugs: If HiFiPix is helpful to your projects, please help star this repo. Thanks! :hugs:
 
