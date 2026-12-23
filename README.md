@@ -63,10 +63,13 @@ pip install -r requirements.txt
 ```
 #### Step 2: Download the pretrained models
 - Download our lora weights `weight_pixel/HiFiPix` from [GoogleDrive](https://drive.google.com/file/d/1Omdb1nTHD3ch4fvxs4Q7CoYHKUKwnIqR/view?usp=drive_link).
+- Download the DINOv3-ConvNeXt-Large `dinov3_gan/dinov3_weights` from [GoogleDrive](https://drive.google.com/file/d/1-kSZ2BfBJfO4DvEftju__XGT6Rsj596m/view).
+
 
 #### Step 3: Run testing command
 Use **Dual-Q-Bench** test set as the test example.
 ```
+export HF_ENDPOINT=https://hf-mirror.com
 python infer/infer_omgsr_hidream_patch.py \
     --input_image /data/Val/Dual-Q-Bench/lq/ \
     --output_dir ./results/hidream_Dual-Q-Bench \
