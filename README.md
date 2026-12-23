@@ -88,6 +88,19 @@ CUDA_VISIBLE_DEVICES=0 python scripts/metrics.py \
     --log ./logs/metrics \
     --resize_to 1024
 ```
+#### Note: Pixel version of Zimage
+We find that boundary artifacts may be due to model architecture, as this issue does not occur with [L2P](https://github.com/NJU-PCALab/L2P) (Pixel version of [Zimage](https://github.com/Tongyi-MAI/Z-Image)).
+```
+python infer/infer_omgsr_z_pixel.py \
+    --input_image /data/Val/Dual-Q-Bench/lq/ \
+    --output_dir ./results/zimage_pixel_dual \
+    --lora_path ./weight_pixel/L2P \
+    --zimage_path Tongyi-MAI/Z-Image-Turbo \
+    --device cuda \
+    --upscale 1 \
+    --align_method adain \
+    --weight_dpe bf16
+```
 
 
 ## <a name="results"></a>🔎 Results
