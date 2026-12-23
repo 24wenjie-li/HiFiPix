@@ -62,8 +62,8 @@ pip install -r requirements.txt
             ├── test_HR
 ```
 #### Step 2: Download the pretrained models
-- Download our lora weights `weight_pixel/HiFiPix` from [GoogleDrive](https://drive.google.com/file/d/1Omdb1nTHD3ch4fvxs4Q7CoYHKUKwnIqR/view?usp=drive_link).
-- Download the DINOv3-ConvNeXt-Large `dinov3_gan/dinov3_weights` from [GoogleDrive](https://drive.google.com/file/d/1-kSZ2BfBJfO4DvEftju__XGT6Rsj596m/view).
+- Download our lora weights to `weight_pixel/HiFiPix` from [GoogleDrive](https://drive.google.com/file/d/1Omdb1nTHD3ch4fvxs4Q7CoYHKUKwnIqR/view?usp=drive_link).
+- Download the DINOv3-ConvNeXt-Large to `dinov3_gan/dinov3_weights` from [GoogleDrive](https://drive.google.com/file/d/1-kSZ2BfBJfO4DvEftju__XGT6Rsj596m/view).
 
 
 #### Step 3: Run testing command
@@ -89,7 +89,8 @@ CUDA_VISIBLE_DEVICES=0 python scripts/metrics.py \
     --resize_to 1024
 ```
 #### Note: Pixel version of Zimage
-We find that boundary artifacts may be due to model architecture, as this issue does not occur with [L2P](https://github.com/NJU-PCALab/L2P) (Pixel version of [Zimage](https://github.com/Tongyi-MAI/Z-Image)).
+We find that boundary artifacts may be due to model architecture, as this issue does not occur with [L2P](https://github.com/NJU-PCALab/L2P) (Pixel version of [Zimage](https://github.com/Tongyi-MAI/Z-Image)). However, we have not fine-tuned this version extensively. You can download this preliminary version to `weight_pixel/L2P` from [GoogleDrive](https://drive.google.com/file/d/1edOhLc_6r2s55RI7mR7P1pykrJpn2toD/view?usp=sharing) to try the pixel-based Zimage.
+
 ```
 python infer/infer_omgsr_z_pixel.py \
     --input_image /data/Val/Dual-Q-Bench/lq/ \
