@@ -107,6 +107,20 @@ python infer/infer_omgsr_z_pixel.py \
 ## <a name="results"></a>🔎 Results
 - We have relased the `visual results` of our method for RealSR, DrealSR, GGT-GeneralMix, and Dual-Q-Bench test sets in [GoogleDrive](https://drive.google.com/file/d/1VeEN4FLykdDX788kiw_k42vQb--UrQ_X/view?usp=drive_link).
 
+<details>
+    <summary> Quantitative comparison with the state-of-the-art methods across real-world benchmarks (click to expand). </summary>
+    <p align="center">
+    <img width="900" src="assets/quanti.png">
+    </p>
+</details>
+
+<details>
+    <summary> Qualitative comparisons with the state-of-the-art methods across real-world benchmarks (click to expand). </summary>
+    <p align="center">
+    <img width="900" src="assets/quali.png">
+    </p>
+</details>
+
 
 ## 🎫 <a name="license"></a>License
 This project is released under the [Apache 2.0 license](LICENSE).
