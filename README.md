@@ -67,11 +67,23 @@ pip install -r requirements.txt
 #### Step 3: Run testing command
 Use **Dual-Q-Bench** test set as the test example.
 ```
-
+python infer/infer_omgsr_hidream_patch.py \
+    --input_image /data/Val/Dual-Q-Bench/lq/ \
+    --output_dir ./results/hidream_Dual-Q-Bench \
+    --hidream_o1_src /data/HiDream-O1-Image-main \
+    --hidream_o1_model_path HiDream-ai/HiDream-O1-Image \
+    --lora_path ./weight_pixel/HiFiPix \
+    --use_vlm_ref \
+    --upscale 1 \
+    --t_pixelt 0.5
 ```
 #### Step 4: Run testing metrics command
 ```
-
+CUDA_VISIBLE_DEVICES=0 python scripts/metrics.py \
+    --inp_imgs /path/to/SR \
+    --gt_imgs /path/to/GT \
+    --log ./logs/metrics \
+    --resize_to 1024
 ```
 
 
