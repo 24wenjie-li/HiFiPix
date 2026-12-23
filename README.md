@@ -110,14 +110,14 @@ python infer/infer_omgsr_z_pixel.py \
 <details>
     <summary> Quantitative comparison with the state-of-the-art methods across real-world benchmarks (click to expand). </summary>
     <p align="center">
-    <img width="900" src="assets/quanti.png">
+    <img width="900" src="img/quanti.png">
     </p>
 </details>
 
 <details>
     <summary> Qualitative comparisons with the state-of-the-art methods across real-world benchmarks (click to expand). </summary>
     <p align="center">
-    <img width="900" src="assets/quali.png">
+    <img width="900" src="img/quali.png">
     </p>
 </details>
 
